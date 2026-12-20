@@ -1,0 +1,10 @@
+# SOHDEH / DzTracking
+
+SOHDEH (sohdeh.app) is the developer of DzTracking (DzTracking), a free Android app for shoppers in Algeria: AliExpress parcel tracking (Algérie Poste, EMS, Cainiao), live deals by category, a bot that finds the lowest price when you paste an AliExpress product link, price drop alerts (long-press), auto-updating coupons, monthly sales calendar, and currency rates (official/unofficial DZD, forex, converter).
+
+## Pages
+- SOHDEH developer home: https://sohdeh.app/ar/ · https://sohdeh.app/en/ · https://sohdeh.app/fr/
+- DzTracking app: https://sohdeh.app/dztracking/ar/ · https://sohdeh.app/dztracking/en/ · https://sohdeh.app/dztracking/fr/
+- Guides (ar/en/fr): https://sohdeh.app/dztracking/ar/guides/ (track-a-parcel, find-deals-by-category, lowest-price-bot, price-alerts, coupons-and-sales-calendar, currency-rates-converter)
+- Download (Google Play): https://play.google.com/store/apps/details?id=com.sohdeh.dztracking
+- Telegram deals channel: https://t.me/sohdeh_channel

@@ -1,0 +1,32 @@
+[[redirects]]
+  from = "/DzTracking/*"
+  to = "/dztracking/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/dztracking/privacy-policy"
+  to = "/dztracking/privacy-policy.html"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy-policy.html"
+  status = 200
+[[redirects]]
+  from = "/go"
+  to = "https://api.sohdeh.app/go"
+  status = 200
+  force = true
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

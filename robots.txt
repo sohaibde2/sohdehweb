@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sohdeh.app/sitemap.xml
